@@ -1,0 +1,4 @@
+prior,mu_bounds_mag,distance_bounds_mpc,mu_prior_density,distance_prior_density,beta_mag_inverse,host_selection_corrected
+A_flat_mu,"[25,35]","[1,100]","proportional to exp(beta*mu), normalized on bounds",proportional to 1/D,0.0,False
+B_flat_D,"[25,35]","[1,100]","proportional to exp(beta*mu), normalized on bounds",constant,0.4605170185988092,False
+C_volume_D2,"[25,35]","[1,100]","proportional to exp(beta*mu), normalized on bounds",3 D^2/(100^3-1^3),1.3815510557964275,False
